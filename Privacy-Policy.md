@@ -1,4 +1,3 @@
-# Privacy Policy
 Open in VLC / MPC-HC Browser Extension and its windows helper app respect your privacy. They do not collect, store, or share any data — everything runs entirely on your own computer.
 
 * No personal data is collected, processed, or transmitted.
